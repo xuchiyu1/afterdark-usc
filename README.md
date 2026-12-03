@@ -45,6 +45,6 @@ Built by Chiyu Xu for SSCI 591. Codex assisted with implementation, data export,
 
 ## Verification
 
-On December 2, 2026, a fresh unauthenticated browser loaded all seven application resources with HTTP 200. Checks passed for all six observations, food/type filters, reset, popups and a 390px layout with no horizontal overflow or page errors. All runtime external service requests were blocked during the check. Physical phone/cellular and another-person checks must be recorded separately; viewport emulation is not a physical phone test.
+On December 2, 2026, a fresh unauthenticated browser loaded all seven application resources with HTTP 200. Checks passed for all six observations, food/type filters, reset, popups and a 390px layout with no horizontal overflow or page errors. All runtime external service requests were blocked during the check. On December 3, Chiyu confirmed that a physical phone using cellular data and a classmate both opened the live app successfully and saw all six records. This manual result was reported by Chiyu, separately from automated viewport checks.
 
 The test pass also led to a clearer one-line comfort filter label. Snapshot dates and manual refresh behavior are visible on the page. The Basic plan is $0/month with 100 GB transfer and 1M requests, after which delivery pauses. No paid upgrade was selected. An account budget alert was created before deployment; its recipient email must be verified in AWS.
