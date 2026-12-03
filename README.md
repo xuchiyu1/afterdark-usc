@@ -2,6 +2,10 @@
 
 A small public-facing Web GIS app for SSCI 591 Project 5. The summit-safe build reads a local GeoJSON snapshot of Survey123 observations and displays them on a responsive Leaflet map. Leaflet and the schematic USC context map are bundled locally, so the demonstration does not depend on ArcGIS, OpenStreetMap tiles, or a CDN at runtime.
 
+Live app: https://afterdark-usc.amplify.app/
+
+Source: https://github.com/xuchiyu1/afterdark-usc
+
 ## User-visible improvement over Project 4
 
 - Results map rather than a submission form only
@@ -33,17 +37,14 @@ The converter writes only the public-facing fields used by the interface. Creato
 
 ## Deployment target
 
-AWS Amplify Hosting, connected to a GitHub repository containing these static files.
+AWS Amplify Basic, deployed by uploading a static ZIP. The GitHub repository is the public source archive; pushes do not automatically update this deployment. To update the live site, make a new ZIP with index.html at the root and upload a new deployment in Amplify. No build, database, authentication backend, secrets or environment variables are required.
 
 ## Credits
 
 Built by Chiyu Xu for SSCI 591. Codex assisted with implementation, data export, verification, and deployment documentation. Mapping library: Leaflet 1.9.4, BSD-2-Clause; see the bundled license. Local schematic context map was prepared for this student prototype and is not a navigation basemap.
 
-## Project 5 submission still needed
+## Verification
 
-- Public live URL with no sign-in
-- Public GitHub repository URL
-- Phone/cellular test and second-person test
-- One visible fix based on testing
-- AWS usage/limit screenshot and budget alert
-- One-page Cloud Card PDF (300–500 words plus screenshots)
+On December 2, 2026, a fresh unauthenticated browser loaded all seven application resources with HTTP 200. Checks passed for all six observations, food/type filters, reset, popups and a 390px layout with no horizontal overflow or page errors. All runtime external service requests were blocked during the check. Physical phone/cellular and another-person checks must be recorded separately; viewport emulation is not a physical phone test.
+
+The test pass also led to a clearer one-line comfort filter label. Snapshot dates and manual refresh behavior are visible on the page. The Basic plan is $0/month with 100 GB transfer and 1M requests, after which delivery pauses. No paid upgrade was selected. An account budget alert was created before deployment; its recipient email must be verified in AWS.
