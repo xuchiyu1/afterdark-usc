@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A community-reported map of late-night food and final-block walking conditions near USC."
+    />
+    <title>AfterDark USC Results Map</title>
+    <link rel="stylesheet" href="vendor/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Community observations near USC</p>
+        <h1>AfterDark USC</h1>
+        <p class="hero__summary">
+          Find reported late-night food options and compare the final walk to each entrance.
+        </p>
+        <div class="hero__actions">
+          <a
+            class="button button--primary"
+            href="https://arcg.is/qfTbK"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Add an observation
+          </a>
+          <a class="button button--ghost" href="#map-section">Explore the map</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="how-to-use-title">
+        <div>
+          <p class="section-kicker">How to use it</p>
+          <h2 id="how-to-use-title">Filter, compare, then verify</h2>
+          <p>
+            Each point is a community-submitted observation, not a guarantee of current hours or
+            personal safety. Confirm business hours and use your own judgment before traveling.
+          </p>
+        </div>
+        <dl class="stats" aria-label="Map summary">
+          <div>
+            <dt id="visible-count">—</dt>
+            <dd>visible reports</dd>
+          </div>
+          <div>
+            <dt id="available-count">—</dt>
+            <dd>reported food available</dd>
+          </div>
+          <div>
+            <dt id="average-comfort">—</dt>
+            <dd>average walk comfort</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="map-shell" id="map-section" aria-labelledby="map-title">
+        <div class="map-shell__heading">
+          <div>
+            <p class="section-kicker">Live results</p>
+            <h2 id="map-title">Late-night reports around USC</h2>
+          </div>
+          <p class="updated" id="updated-at">Loading community reports…</p>
+        </div>
+
+        <div class="filters" aria-label="Map filters">
+          <label>
+            Food after 10 PM
+            <select id="food-filter">
+              <option value="all">All reports</option>
+              <option value="Yes">Yes</option>
+              <option value="Not sure">Not sure</option>
+              <option value="No">No</option>
+            </select>
+          </label>
+
+          <label>
+            Place type
+            <select id="type-filter">
+              <option value="all">All types</option>
+              <option value="Restaurant">Restaurant</option>
+              <option value="Cafe or bakery">Cafe or bakery</option>
+              <option value="Food truck">Food truck</option>
+              <option value="Convenience store or market">Convenience store or market</option>
+            </select>
+          </label>
+
+          <label>
+            Minimum walk comfort: <strong id="comfort-value">1</strong>/5
+            <input id="comfort-filter" type="range" min="1" max="5" step="1" value="1" />
+          </label>
+
+          <button class="button button--small" id="reset-filters" type="button">Reset filters</button>
+        </div>
+
+        <div class="status" id="status-message" role="status" hidden></div>
+        <div id="map" aria-label="Interactive map of submitted observations"></div>
+
+        <div class="legend" aria-label="Map legend">
+          <span><i class="legend-dot legend-dot--yes"></i> Food reported available</span>
+          <span><i class="legend-dot legend-dot--unsure"></i> Not sure</span>
+          <span><i class="legend-dot legend-dot--no"></i> Not available</span>
+        </div>
+      </section>
+
+      <section class="method" aria-labelledby="method-title">
+        <div>
+          <p class="section-kicker">About the data</p>
+          <h2 id="method-title">A small community dataset</h2>
+        </div>
+        <p>
+          This local snapshot is exported from an ArcGIS Survey123 form. The map displays the place name, place type,
+          reported food availability, entrance lighting, walk-comfort score, and whether the place
+          felt like a practical late-night option. Names and account identifiers are not displayed.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Student project for SSCI 591 · University of Southern California</p>
+      <a href="https://arcg.is/qfTbK" target="_blank" rel="noopener noreferrer">Contribute a report</a>
+    </footer>
+
+    <script src="vendor/leaflet.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
