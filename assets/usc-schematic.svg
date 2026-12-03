@@ -1,44 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
-  <title id="title">Schematic map of the USC area</title>
-  <desc id="desc">A locally stored, non-navigational context map showing USC and major surrounding streets.</desc>
-  <rect width="1400" height="900" fill="#eee9df"/>
-  <g fill="#dfe8db" stroke="#cad7c5" stroke-width="3">
-    <path d="M260 190H1120V710H260Z"/>
-    <path d="M70 80H230V310H70Z"/>
-    <path d="M1170 600H1350V840H1170Z"/>
-  </g>
-  <g stroke="#fff" stroke-linecap="round">
-    <path d="M0 155H1400" stroke-width="48"/>
-    <path d="M0 755H1400" stroke-width="54"/>
-    <path d="M220 0V900" stroke-width="46"/>
-    <path d="M1160 0V900" stroke-width="54"/>
-    <path d="M0 455H1400" stroke-width="25"/>
-    <path d="M480 0V900" stroke-width="24"/>
-    <path d="M780 0V900" stroke-width="24"/>
-    <path d="M990 0V900" stroke-width="24"/>
-  </g>
-  <g stroke="#d4ccc0" stroke-width="3" stroke-dasharray="18 12">
-    <path d="M0 155H1400"/>
-    <path d="M0 755H1400"/>
-    <path d="M220 0V900"/>
-    <path d="M1160 0V900"/>
-  </g>
-  <g fill="#f6f1e8" stroke="#c9beaE" stroke-width="2">
-    <rect x="330" y="245" width="120" height="120" rx="10"/>
-    <rect x="525" y="240" width="170" height="130" rx="10"/>
-    <rect x="825" y="235" width="120" height="135" rx="10"/>
-    <rect x="315" y="510" width="135" height="125" rx="10"/>
-    <rect x="520" y="500" width="180" height="145" rx="10"/>
-    <rect x="825" y="505" width="115" height="135" rx="10"/>
-  </g>
-  <g fill="#736c63" font-family="Arial, sans-serif">
-    <text x="700" y="125" text-anchor="middle" font-size="28" font-weight="700">Jefferson Boulevard</text>
-    <text x="700" y="825" text-anchor="middle" font-size="28" font-weight="700">Exposition Boulevard</text>
-    <text x="175" y="520" transform="rotate(-90 175 520)" text-anchor="middle" font-size="27" font-weight="700">Vermont Avenue</text>
-    <text x="1215" y="520" transform="rotate(-90 1215 520)" text-anchor="middle" font-size="27" font-weight="700">Figueroa Street</text>
-    <text x="700" y="450" text-anchor="middle" font-size="78" font-family="Georgia, serif" font-weight="700" fill="#8a1538">USC</text>
-    <text x="700" y="492" text-anchor="middle" font-size="23" letter-spacing="5">UNIVERSITY PARK</text>
-    <text x="700" y="875" text-anchor="middle" font-size="18" fill="#8b8278">LOCAL SCHEMATIC CONTEXT · NOT FOR NAVIGATION</text>
-  </g>
-  <circle cx="700" cy="425" r="22" fill="#f3b33d" stroke="#8a1538" stroke-width="7"/>
-</svg>
+<title id="title">USC area schematic context</title>
+<desc id="desc">Approximate major streets and USC context only. Not for navigation. Report coordinates are from community submissions.</desc>
+<rect width="1400" height="900" fill="#eee9df"/>
+<path d="M410 367 L783 388 L858 600 L410 600Z" fill="#dfe8db" stroke="#bfcfbb" stroke-width="3"/>
+<g stroke="#fff" stroke-width="28">
+<path d="M410 0V900"/><path d="M100 350L1400 420"/><path d="M0 600H1400"/><path d="M705 0L1010 900"/><path d="M0 220H1400"/><path d="M0 720H1400"/>
+</g>
+<g fill="#736c63" font-family="Arial,sans-serif" font-size="23">
+<text x="90" y="330">Jefferson Blvd</text><text x="65" y="586">Exposition Blvd</text>
+<text x="390" y="180" transform="rotate(-90 390 180)">Vermont Ave</text>
+<text x="850" y="200" transform="rotate(69 850 200)">Figueroa St</text>
+<text x="70" y="205">W 30th St</text><text x="70" y="705">W Martin Luther King Jr Blvd</text>
+<text x="600" y="480" font-family="Georgia,serif" font-size="60" font-weight="bold" fill="#8a1538">USC</text>
+<text x="550" y="515" font-size="17">UNIVERSITY PARK</text>
+<text x="60" y="865" font-size="16">APPROXIMATE CONTEXT ONLY · NOT FOR NAVIGATION</text>
+</g></svg>
