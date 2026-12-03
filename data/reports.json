@@ -1,4 +1,119 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.278624,
+          34.024869
+        ]
+      },
+      "properties": {
+        "place_name": "heytea",
+        "untitled_question_2": "Cafe or bakery",
+        "untitled_question_3": "No",
+        "untitled_question_6": "Good",
+        "walk_comfort_1_very_uncomfortab": "5",
+        "untitled_question_11": "No",
+        "CreationDate": 1793391988087
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290566642,
+          34.032093461
+        ]
+      },
+      "properties": {
+        "place_name": "ralphs",
+        "untitled_question_2": "Convenience store or market",
+        "untitled_question_3": "Yes",
+        "untitled_question_6": "Moderate",
+        "walk_comfort_1_very_uncomfortab": "3",
+        "untitled_question_11": "Yes",
+        "CreationDate": 1793844167226
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277851,
+          34.024812
+        ]
+      },
+      "properties": {
+        "place_name": "EI Huero",
+        "untitled_question_2": "Food truck",
+        "untitled_question_3": "Yes",
+        "untitled_question_6": "Poor",
+        "walk_comfort_1_very_uncomfortab": "3",
+        "untitled_question_11": "Yes",
+        "CreationDate": 1793844237601
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.285251,
+          34.025165
+        ]
+      },
+      "properties": {
+        "place_name": "Insomnia cookies",
+        "untitled_question_2": "Cafe or bakery",
+        "untitled_question_3": "Not sure",
+        "untitled_question_6": "Good",
+        "walk_comfort_1_very_uncomfortab": "4",
+        "untitled_question_11": "Yes",
+        "CreationDate": 1793844300915
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.274995,
+          34.028786
+        ]
+      },
+      "properties": {
+        "place_name": "Jacks N Joe",
+        "untitled_question_2": "Restaurant",
+        "untitled_question_3": "No",
+        "untitled_question_6": "Moderate",
+        "walk_comfort_1_very_uncomfortab": "3",
+        "untitled_question_11": "Maybe",
+        "CreationDate": 1793844354567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2841968,
+          34.0232437
+        ]
+      },
+      "properties": {
+        "place_name": "Amino Avenue",
+        "untitled_question_2": "Cafe or bakery",
+        "untitled_question_3": "Not sure",
+        "untitled_question_6": "Poor",
+        "walk_comfort_1_very_uncomfortab": "4",
+        "untitled_question_11": "No",
+        "CreationDate": 1793844494759
+      }
+    }
+  ]
 }

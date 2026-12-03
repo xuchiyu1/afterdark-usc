@@ -4,7 +4,7 @@ A small public-facing Web GIS app for SSCI 591 Project 5. The summit-safe build 
 
 ## User-visible improvement over Project 4
 
-- Live results map rather than a submission form only
+- Results map rather than a submission form only
 - Filters for food availability, place type, and minimum walk-comfort score
 - Responsive layout for phone testing
 - Direct link back to the Survey123 form
@@ -21,7 +21,7 @@ Then open `http://localhost:8000`.
 
 ## Local data
 
-The app reads `data/reports.json`. It must be a GeoJSON FeatureCollection using the verified Survey123 fields. An empty valid file is included until the six real records are exported.
+The app reads `data/reports.json`: six actual Survey123 observations recorded October 30 through November 4, 2026, exported December 2, 2026. These are historical observations, not current business hours or verified safety ratings. New submissions require a reviewed export and redeployment. Coordinates and spellings are preserved from the submissions; location accuracy has not been independently verified.
 
 To convert an ArcGIS CSV export:
 
@@ -34,6 +34,10 @@ The converter writes only the public-facing fields used by the interface. Creato
 ## Deployment target
 
 AWS Amplify Hosting, connected to a GitHub repository containing these static files.
+
+## Credits
+
+Built by Chiyu Xu for SSCI 591. Codex assisted with implementation, data export, verification, and deployment documentation. Mapping library: Leaflet 1.9.4, BSD-2-Clause; see the bundled license. Local schematic context map was prepared for this student prototype and is not a navigation basemap.
 
 ## Project 5 submission still needed
 
